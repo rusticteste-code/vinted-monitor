@@ -3,6 +3,7 @@
     {
       "name": "Balenciaga Arena",
       "search_text": "balenciaga arena",
+      "size_ids": [56, 1196, 57, 1197, 58, 1198, 59, 1199, 60, 1200, 61, 62, 1574, 776, 778, 779, 780, 781, 782, 783, 784, 785, 786, 787, 788, 789, 790, 792, 794],
       "include_bumped": true,
       "domain": "vinted.de"
     },
